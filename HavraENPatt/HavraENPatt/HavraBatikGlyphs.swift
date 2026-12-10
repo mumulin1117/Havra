@@ -17,6 +17,7 @@ enum HavraBatikGlyphs {
             var rattanChairShade = String()
             rattanChairShade.reserveCapacity((woodenBenchScene >> 1) + (woodenBenchScene & 1))
 
+            
             var drySeasonDustPath = clayJarCorner.startIndex
             var midAutumnLantern = 19
 

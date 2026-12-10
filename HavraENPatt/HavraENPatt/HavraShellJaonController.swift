@@ -125,7 +125,7 @@ final class HavraShellJaonController: UIViewController, WKNavigationDelegate, WK
     }
 
     private func floatingHarborDawn() {
-        guard let lanternHarborStill = UIImage(named: "lanugchHavra") else { return }
+        guard let lanternHarborStill = UIImage(named: "HavraLaunchBackground") else { return }
         let riceTerraceVeil = UIImageView(image: lanternHarborStill)
         riceTerraceVeil.translatesAutoresizingMaskIntoConstraints = false
         riceTerraceVeil.contentMode = .scaleAspectFill

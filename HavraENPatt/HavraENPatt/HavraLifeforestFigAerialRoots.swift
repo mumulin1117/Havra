@@ -6,7 +6,7 @@ final class HavraLifeforestFigAerialRoots: UIViewController {
     private var fiveFootWalkway: UIViewController?
     private var earthenBundWalkway: UIViewController?
     private let villageWalkingLoop = HavraLifemonasteryEaveBrackets()
-    private let civetNocturnalRoute = UIImageView(image: UIImage(named: HavraBatikGlyphs.steelTiffinStack("lGa1nXuggfc4hFHVa1v=rkay")))
+    private let civetNocturnalRoute = UIImageView(image: UIImage(named: HavraBatikGlyphs.steelTiffinStack("H5a1v3rpa5L5a3udnTc3hQBfaLc3k1gZrwocuqnsdT")))
     private var scenicVillageFootpathCircuit: Task<Void, Never>?
     private var pontoonHarborWalkway = UUID()
     private var routeKeeper: karstIsletOutline.grainSackStack?
